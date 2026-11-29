@@ -5,7 +5,7 @@ from Error import Error_Test
     #"\nEnter longitude in degrees: "
     #"\nEnter the initial at the very start velocity in m/s: ",
     #"\nEnter the mass of the planet in kg: ",
-    #"\nEnter the width of the planet in km: ",
+    #"\nEnter the width onxsndfdssnf the planet in km: ",
    # "\nEnter the mass of the object in kg:",
   #  "\nEnter the time of acceleration in seconds (enter 0 if there is no acceleration): ",
  #   "\nEnter the acceleration of the rocket in m/s^2: ",]
