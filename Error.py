@@ -1,3 +1,4 @@
+#import sympy as sp
 def Error_Test(Type,Func_input, Lrange,Urange):
     True_False=0
     conver={
@@ -5,6 +6,7 @@ def Error_Test(Type,Func_input, Lrange,Urange):
         "str": str,
         "char": str,
         "float": float
+        #"eqation": "eqation" 
     }
     
     
